@@ -1,5 +1,5 @@
-💡NIGHTSPIRE INTEL
-==================
+💡INTEL
+========
 📌Initially found in March 2025
 📌Infected about 120 Victims in short span; since March 2025
 📌As of now, 34 Countries were targeted excluding CIS and China🇨🇳
@@ -21,6 +21,13 @@
 📌The group started to showcase their succesfull Ransom Negotiation Chat with various clients by masking the identity, who already paid for Decryption Keys
 📌Analyzing the chat, it is found that the group is gaining access by exploiting vulnerabilities of unpatched services
 📌In the Data Leak Section, instead of Data Leaks, those are marked as "Selling" for various price range from $100 to $5000
+💡PHP WEB: LARAVEL
+💡Onion hostname prefix "nspire", DB name "www_nightspire_blog"
+💡Server ran out of disk space
+💡Built on Laravel 11/12 with PostgreSQL
+💡Shared rate-limit bucket for all visitors as every request arrives as 127.0.0.1 behind a local proxy
+💡Victim records at /database/targets/{id}
+💡DB cache table likely bloated: Postgres extending a second 1 GB segment (16388.1), 160 ms PK lookup
 
 Sample Analysis
 ===============
